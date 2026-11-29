@@ -2,7 +2,7 @@
 import { useCallback, useEffect, useState } from "react";
 import { QRCodeSVG } from "qrcode.react";
 
-const API_URL = "http://localhost:5000/api/certificates";
+const API_URL = "https://hkaarwaanreact-lyeo.onrender.com/api/certificates";
 
 export default function VerifyCertificate() {
   const [serial, setSerial] = useState("");
