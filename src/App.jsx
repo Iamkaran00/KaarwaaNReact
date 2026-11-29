@@ -126,6 +126,10 @@ function App() {
           path="/verify-certificate"
           element={<VerifyCertificate />}
         />
+        <Route
+  path="/certificate_verification"
+  element={<VerifyCertificate />}
+/>
 
         <Route path="*" element={<NotFound />} />
       </Routes>
